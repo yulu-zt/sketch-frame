@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>草图框架台 · 版本入口</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316191e'/%3E%3Cg stroke='%237ea8d6' stroke-width='2' fill='none'%3E%3Crect x='6' y='6' width='20' height='20'/%3E%3Cpath d='M6 12h14v14'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+  :root{--paper:#f2f3ef;--ink:#1b2027;--line:#d5dad6;--muted:#6b757d;--acc:#1f6fb2}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+       font:14px/1.7 "Microsoft YaHei UI","微软雅黑",-apple-system,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 24px 72px}
+  h1{margin:0 0 6px;font-size:22px;letter-spacing:.5px}
+  .sub{color:var(--muted);font-size:13px;margin-bottom:34px}
+  .cards{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+  @media(max-width:560px){.cards{grid-template-columns:1fr}}
+  a.card{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);
+         border-radius:10px;padding:18px 20px;transition:.15s}
+  a.card:hover{border-color:var(--acc);box-shadow:0 2px 12px rgba(31,111,178,.10)}
+  .card .t{font-size:15px;font-weight:600;margin-bottom:4px}
+  .card .d{font-size:12.5px;color:var(--muted)}
+  .tag{display:inline-block;font:11px/1 Consolas,monospace;color:var(--acc);
+       border:1px solid rgba(31,111,178,.35);border-radius:4px;padding:3px 6px;margin-left:6px;vertical-align:2px}
+  .note{margin-top:34px;border-top:1px solid var(--line);padding-top:22px;font-size:13px;color:#3c454d}
+  .note b{color:var(--ink)}
+  .note ul{margin:8px 0 0;padding-left:20px}
+  .note li{margin:5px 0}
+  code{font:12px Consolas,monospace;background:#e8ece8;padding:1px 5px;border-radius:3px}
+  .foot{margin-top:26px;font-size:12px;color:#98a1a8}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>草图框架台</h1>
+  <div class="sub">机械零件模块化拼接 · 1:1 真尺寸毫米 · 2D 草图为设计真源</div>
+
+  <div class="cards">
+    <a class="card" href="latest/">
+      <div class="t">最新版<span class="tag">latest</span></div>
+      <div class="d">跟随更新，刷新即最新。日常使用点这里。</div>
+    </a>
+    <a class="card" href="v7/">
+      <div class="t">冻结版 v7<span class="tag">v7</span></div>
+      <div class="d">内容固定不再变，链接长期有效。交付/评审用。</div>
+    </a>
+  </div>
+
+  <div class="note">
+    <b>数据说明</b>
+    <ul>
+      <li>工程数据保存在<b>你自己浏览器</b>里（localStorage），各人各自独立，互不干扰。</li>
+      <li>本站 <code>latest/</code> 与 <code>v7/</code> 同域名，切换版本<b>不会丢数据</b>。</li>
+      <li>换电脑、清缓存、换浏览器会丢，请用页面里的<b>「导出 JSON」</b>备份，换机时再<b>「导入」</b>。</li>
+      <li>从本地文件 <code>file://</code> 迁到本站的，需先在旧文件里导出 JSON，再在这里导入一次。</li>
+    </ul>
+  </div>
+
+  <div class="note">
+    <b>当前版本 v7</b>
+    <ul>
+      <li>零件模板 49 件，分 10 组：骨架与型材、直线运动、驱动传动、轴系与轴承、紧固件、气动与末端、电子与控制、轮系与行走、板件连接、占位与自定义。</li>
+      <li>支持草图绘制、捕捉、标注、DXF / SVG / JSON / PNG 导出。</li>
+      <li>零件尺寸为标称默认值，量产前按供应商图纸校准。</li>
+    </ul>
+  </div>
+
+  <div class="foot">更新方式：维护者上传新文件后，latest/ 自动生效；冻结版按 v8、v9 另开目录。</div>
+</div>
+</body>
+</html>
